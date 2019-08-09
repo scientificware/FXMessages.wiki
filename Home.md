@@ -2,7 +2,7 @@ Welcome to the FXMessages wiki!
 
 Platform Version|API Level|VERSION_CODE|Notes
 ----|----|----|----
-Android 10|29|Q|Platform Highlights
+Android 10|29|Q|
 Android 9|28|P|Platform Highlights
 Android 8.1|27|O_MR1|Platform Highlights
 Android 8.0|26|O|Platform Highlights
